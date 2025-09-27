@@ -1,0 +1,61 @@
+<!-- <p>{{name}}</p>
+<img [src]="imageUrl" class="new-cl"/>
+<div>
+<img [src]="imageUrl1" class="cl1" (click)="onClick(1)"/>
+<img [src]="img1" class="cl1" (click)="onClick(2)"/>
+<img [src]="img2" class="cl1" (click)="onClick(3)"/>
+<img [src]="img3" class="cl1" (click)="onClick(4)"/>
+</div>
+
+<input type="text" (input)="getInput($event)">
+<p>{{varb}}</p> -->
+
+
+<!-- 
+<div>
+    @if(subscribe){
+        <div>Pls subscribe</div>
+<button class="col"  (click)="sub($event)">Subscribe</button>
+    }
+    @else{
+        <div>you're a member now</div>
+        <button class="col1" (click)="sub($event)">Subscribed</button>
+    }
+</div>
+
+<p>{{count}}</p>
+
+    <button (click)="inc(-1)">-1</button>
+
+    <button (click)="inc(1)">+1</button>
+
+
+    <button (click)="inc(0)">Reset</button>
+
+    <button (click)="inc(5)">+5</button>
+
+    <button (click)="inc(-5)">-5</button> -->
+
+<!-- <input type="text" [(ngModel)]="data">
+<p>{{data}}</p> -->
+
+<!-- @for(data of arr;track data){
+    <p>{{data}}</p>
+} -->
+
+<!-- <div *ngFor="let data of arr">
+    <p>{{data}}</p>
+</div> -->
+
+<!-- <ul>
+    <li *ngFor="let data of arr">
+        {{data}}
+    </li>
+</ul> -->
+@for(data1 of arrObj;track data1){
+    <p>{{data1.name}}-{{data1.mark}}-{{data1.loc}}-<span [ngClass]="data1.mark>5?'col2':'col3'">{{data1.mark>5 ? 'pass' : 'fail'}}</span></p>
+
+<!-- @else(){
+    <p class="col">{{data1.name}}-{{data1.mark}}-{{data1.loc}}-{{'fail'}}</p>
+} -->
+}
